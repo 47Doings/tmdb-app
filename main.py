@@ -1,4 +1,3 @@
-# Imports: brings in libraries for HTTP requests, CLI arguments, environment variables
 import requests
 import argparse
 import os
